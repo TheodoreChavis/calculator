@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Simple JavaScript Calculator</h1>
+  <p>Enter two numbers and choose an operator, then click <strong>Calculate</strong>.</p>
+
+  <form id="calc-form">
+    <label>
+      Number 1:
+      <input type="text" id="x" name="x" inputmode="decimal" required>
+    </label>
+
+    <label>
+      Operator:
+      <select id="operator" name="operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+      </select>
+    </label>
+
+    <label>
+      Number 2:
+      <input type="text" id="y" name="y" inputmode="decimal" required>
+    </label>
+
+    <div class="buttons">
+      <button type="submit" id="calcBtn">Calculate</button>
+      <button type="button" id="clearBtn">Clear Results</button>
+    </div>
+  </form>
+
+  <section>
+    <h2>Results</h2>
+    <table class="calc-table" id="resultsTable">
+      <thead>
+        <tr><th>Number 1</th><th>Operator</th><th>Number 2</th><th>Result</th></tr>
+      </thead>
+      <tbody id="resultsBody"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Summary (Valid Results Only)</h2>
+    <div id="summary"></div>
+  </section>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
+
